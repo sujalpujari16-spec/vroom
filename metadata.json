@@ -1,0 +1,5 @@
+{
+  "name": "vRoom",
+  "description": "Smart Campus Space Intelligence System for real-time room tracking, AI-powered recommendations, and interactive floor management.",
+  "requestFramePermissions": ["geolocation"]
+}
