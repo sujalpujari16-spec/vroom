@@ -1,20 +1,72 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# vROOM — Smart Classroom & Room Management System
 
-# Run and deploy your AI Studio app
+vROOM is a smart campus room management system designed to help students and faculty quickly find available classrooms, check room schedules, reserve rooms, and navigate campus floor layouts.
 
-This contains everything you need to run your app locally.
+The system provides a centralized interface for managing classroom availability, bookings, maintenance requests, timetables, and room information.
 
-View your app in AI Studio: https://ai.studio/apps/b9b5895b-bf2b-4b45-b20a-5268da185122
+## 🚀 Features
 
-## Run Locally
+- 🏫 **Room Availability**
+  - Check which classrooms are available in real time.
+  - View occupied and available rooms.
 
-**Prerequisites:**  Node.js
+- 🗺️ **Interactive Floor Map**
+  - Visualize classrooms and rooms floor-by-floor.
+  - Quickly locate a required room.
 
+- 📅 **Room Booking**
+  - Book available classrooms.
+  - View upcoming reservations.
+  - Manage room reservations.
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+- 📊 **Dashboard & Analytics**
+  - Overview of room usage and availability.
+  - Monitor booking and occupancy information.
+
+- 🔧 **Maintenance Reporting**
+  - Report classroom or equipment maintenance issues.
+  - Track maintenance-related requests.
+
+- 👨‍🎓 **Student Management**
+  - Manage student room booking activities.
+
+- 👨‍🏫 **Timetable Management**
+  - Manage classroom schedules and timetable information.
+
+- 🤖 **IoT Simulation**
+  - Simulated smart-campus/IoT functionality for room occupancy and availability.
+
+## 🛠️ Technology Stack
+
+### Frontend
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+
+### Backend / Database
+- Node.js
+- MySQL / SQLite
+
+### Development Tools
+- Git
+- GitHub
+- Vite
+
+## 📂 Project Structure
+
+```text
+vROOM/
+│
+├── src/
+│   ├── components/
+│   ├── pages/
+│   ├── ...
+│
+├── public/
+├── index.html
+├── package.json
+├── package-lock.json
+├── vite.config.ts
+├── tsconfig.json
+└── README.md
